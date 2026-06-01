@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    LUMI - Login e Cadastro
+  </title>
+
+  <!-- FONT -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="login.css">
+
+</head>
+
+<body>
+
+  <section class="auth-section">
+
+    <div class="auth-container">
+
+      <!-- LADO ESQUERDO -->
+
+      <div class="auth-left">
+
+        <!-- LOGO -->
+
+        <div class="logo">
+
+          <div class="logo-icon">
+            📘
+          </div>
+
+          <div>
+
+            <h2>LUMI</h2>
+
+            <span>
+              Construindo futuros profissionais
+            </span>
+
+          </div>
+
+        </div>
+
+        <!-- TEXTO -->
+
+        <div class="left-content">
+
+          <h1>
+
+            Seu futuro
+            <br>
+
+            começa
+            <span>
+              aqui.
+            </span>
+
+          </h1>
+
+          <p>
+            Faça login ou crie sua conta para acessar
+            cursos, orientação profissional e oportunidades.
+          </p>
+
+          <!-- BENEFÍCIOS -->
+
+          <div class="benefits">
+
+            <!-- BENEFÍCIO 1 -->
+
+            <div class="benefit-card">
+
+              <span>
+                🎓
+              </span>
+
+              <div>
+
+                <h3>
+                  Cursos certificados
+                </h3>
+
+                <p>
+                  Aprenda com qualidade.
+                </p>
+
+              </div>
+
+            </div>
+
+            <!-- BENEFÍCIO 2 -->
+
+            <div class="benefit-card">
+
+              <span>
+                💼
+              </span>
+
+              <div>
+
+                <h3>
+                  Preparação profissional
+                </h3>
+
+                <p>
+                  Entre no mercado com confiança.
+                </p>
+
+              </div>
+
+            </div>
+
+            <!-- BENEFÍCIO 3 -->
+
+            <div class="benefit-card">
+
+              <span>
+                🚀
+              </span>
+
+              <div>
+
+                <h3>
+                  Desenvolva sua carreira
+                </h3>
+
+                <p>
+                  Conquiste novas oportunidades.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- LADO DIREITO -->
+
+      <div class="auth-right">
+
+        <div class="form-box">
+
+          <!-- TABS -->
+
+          <div class="tabs">
+
+            <button
+              class="tab active"
+              id="loginBtn"
+            >
+              Entrar
+            </button>
+
+            <button
+              class="tab"
+              id="registerBtn"
+            >
+              Cadastro
+            </button>
+
+          </div>
+
+          <!-- LOGIN -->
+
+          <form
+            id="loginForm"
+            class="form active-form"
+          >
+
+            <h2>
+              Bem-vindo de volta 👋
+            </h2>
+
+            <p class="subtitle">
+              Faça login para continuar aprendendo.
+            </p>
+
+            <div class="input-group">
+
+              <label>
+                E-mail
+              </label>
+
+              <input
+                type="email"
+                placeholder="Digite seu email"
+              >
+
+            </div>
+
+            <div class="input-group">
+
+              <label>
+                Senha
+              </label>
+
+              <input
+                type="password"
+                placeholder="Digite sua senha"
+              >
+
+            </div>
+
+            <button
+              type="submit"
+              class="btn-yellow"
+            >
+              Entrar
+            </button>
+
+          </form>
+
+          <!-- CADASTRO -->
+
+          <form
+            id="registerForm"
+            class="form"
+          >
+
+            <h2>
+              Crie sua conta ✨
+            </h2>
+
+            <p class="subtitle">
+              Comece agora sua jornada profissional.
+            </p>
+
+            <div class="input-group">
+
+              <label>
+                Nome completo
+              </label>
+
+              <input
+                type="text"
+                placeholder="Digite seu nome"
+              >
+
+            </div>
+
+            <div class="input-group">
+
+              <label>
+                E-mail
+              </label>
+
+              <input
+                type="email"
+                placeholder="Digite seu email"
+              >
+
+            </div>
+
+            <div class="input-group">
+
+              <label>
+                Senha
+              </label>
+
+              <input
+                type="password"
+                placeholder="Crie uma senha"
+              >
+
+            </div>
+
+            <div class="input-group">
+
+              <label>
+                Confirmar senha
+              </label>
+
+              <input
+                type="password"
+                placeholder="Confirme sua senha"
+              >
+
+            </div>
+
+            <button
+              type="submit"
+              class="btn-yellow"
+            >
+              Criar conta
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- JS -->
+
+  <script src="login.js"></script>
+
+</body>
+</html>
